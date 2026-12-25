@@ -5,9 +5,9 @@ Pi-hole acts as the network-wide DNS and ad-blocking service for the Homelab net
 ## 💡 Purpose
 
 The primary functions of Pi-hole are:
-- **DNS Resolution:** Providing local DNS service for the network.
-- **Ad-Blocking:** Blocking advertisements and tracking domains at the network level, improving browsing privacy and performance.
-- **Local DNS Records:** Allows assigning custom internal names (e.g., `jellyfin.home.arpa`) which Pi-hole resolves to the correct local server IP.
+*   **DNS Resolution:** Providing local DNS service for the network.
+*   **Ad-Blocking:** Blocking advertisements and tracking domains at the network level, improving browsing privacy and performance.
+*   **Local DNS Records:** Allows assigning custom internal names (e.g., `jellyfin.home.arpa`) which Pi-hole resolves to the correct local server IP.
 
 ## 🚀 Architecture Role
 

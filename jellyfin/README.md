@@ -5,10 +5,10 @@ Jellyfin is the self-hosted media server for streaming content within the Homela
 ## 💡 Purpose
 
 This platform allows for the centralized management and playback of various personal media types:
-- Movies
-- TV shows
-- Music
-- Other personal media
+*   Movies
+*   TV shows
+*   Music
+*   Other personal media
 
 ## 🚀 Architecture Role
 

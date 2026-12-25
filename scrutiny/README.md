@@ -5,13 +5,13 @@ This stack is dedicated to collecting, storing, and visualizing performance metr
 ## 💡 Purpose
 
 The purpose is comprehensive service observability:
-- **Prometheus:** Responsible for collecting and time-stamping metrics from services and system resources.
-- **Grafana:** Provides the dashboards used to visualize, analyze, and monitor historical and real-time data.
+*   **Prometheus:** Responsible for collecting and time-stamping metrics from services and system resources.
+*   **Grafana:** Provides the dashboards used to visualize, analyze, and monitor historical and real-time data.
 
 The monitoring stack tracks:
-- Server and system resource usage.
-- Performance of specific Docker services.
-- Service health and historical performance data.
+*   Server and system resource usage.
+*   Performance of specific Docker services.
+*   Service health and historical performance data.
 
 ## 🚀 Architecture Role
 

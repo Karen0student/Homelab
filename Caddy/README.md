@@ -5,9 +5,9 @@ Caddy serves as the primary HTTPS entry point and reverse proxy for all web serv
 ## 💡 Purpose
 
 Caddy is used to:
-- Route domain names to internal Docker containers.
-- Provide automatic HTTPS (via Let's Encrypt) for all services.
-- Keep service ports from being directly exposed to the internet where possible, centralizing access through secure domains.
+*   Route domain names to internal Docker containers.
+*   Provide automatic HTTPS (via Let's Encrypt) for all services.
+*   Keep service ports from being directly exposed to the internet where possible, centralizing access through secure domains.
 
 ## 🚀 Architecture Role
 

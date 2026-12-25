@@ -5,9 +5,9 @@ ComfyUI is a powerful, node-based interface for building and running generative 
 ## 💡 Purpose
 
 Unlike traditional single-prompt generators, ComfyUI allows users to:
-- Visually construct complex, multi-step AI pipelines (workflows).
-- Fine-tune and customize image generation processes.
-- Run various generative AI models and pipelines locally.
+*   Visually construct complex, multi-step AI pipelines (workflows).
+*   Fine-tune and customize image generation processes.
+*   Run various generative AI models and pipelines locally.
 
 ## 🚀 Architecture Role
 
