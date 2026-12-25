@@ -4,6 +4,13 @@
 
 This repository provides a robust, containerized platform designed to run a sophisticated suite of language model services. It integrates a web interface, Ollama, advanced search capabilities (SearxNG), and a terminal interface, all managed through Docker and Docker Compose.
 
+## 💡 Purpose
+The system's core goal is to enable private, local AI experimentation and infrastructure management:
+- **Ollama:** Manages and runs various open-source LLMs locally, allowing for private inference.
+- **Open WebUI:** Provides a user-friendly web interface for chatting with, managing, and interacting with local LLMs.
+- **SearxNG/MCP:** Provides advanced, localized search capabilities to augment the AI and assist with web interactions.
+- **Open Terminal:** Offers an integrated terminal interface for command-line management within the Homelab.
+
 ## 🌐 Architecture & Dependencies
 
 The system is structured as a multi-service application orchestrated by `docker-compose.yml`. Dependencies are managed entirely within the Docker environment, allowing services to communicate using container service names (e.g., `ollama:11434`).
