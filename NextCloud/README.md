@@ -5,10 +5,10 @@ NextCloud is the self-hosted file synchronization and collaboration platform for
 ## 💡 Purpose
 
 This instance serves as a private cloud, allowing users to:
-- Store and access files securely.
-- Synchronize files across multiple devices.
-- Collaborate with files locally.
-- Maintain full control over personal data, keeping it off public cloud services.
+*   Store and access files securely.
+*   Synchronize files across multiple devices.
+*   Collaborate with files locally.
+*   Maintain full control over personal data, keeping it off public cloud services.
 
 ## 🚀 Architecture Role
 

@@ -4,7 +4,7 @@
 
 This repository provides a robust, containerized platform designed to run a sophisticated suite of language model services. It integrates a web interface, Ollama, advanced search capabilities (SearxNG), and a terminal interface, all managed through Docker and Docker Compose.
 
-## ⚡ Quick Start
+## Quick Start: To get the system up and running quickly:
 
 To get the system up and running quickly:
 

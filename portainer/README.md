@@ -5,10 +5,10 @@ Portainer is the centralized management interface for the Homelab's Docker envir
 ## 💡 Purpose
 
 Portainer provides a graphical user interface (GUI) to manage and monitor all Docker components, allowing for:
-- Managing containers and volumes.
-- Inspecting and viewing container logs.
-- Managing Docker images and networks.
-- Overseeing complex Docker Compose stacks.
+*   Managing containers and volumes.
+*   Inspecting and viewing container logs.
+*   Managing Docker images and networks.
+*   Overseeing complex Docker Compose stacks.
 
 ## 🚀 Architecture Role
 
